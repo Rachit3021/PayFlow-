@@ -1,4 +1,4 @@
-# PayFlow - Assignment Submission
+# PayFlow - Build the backend of a UPI-style payment app
 
 ## Project Overview
 
